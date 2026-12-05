@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "retcount": {
+      "url": "https://test.retcount.uz/mcp",
+      "headers": {
+        "Authorization": "Bearer rc_YOUR_API_KEY_HERE"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Secrets / local MCP auth (never commit API keys)
+.cursor/mcp.json
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
